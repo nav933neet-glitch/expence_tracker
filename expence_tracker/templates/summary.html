@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Summary</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <h1>Expense Summary</h1>
+    <h2>Total Income: ₹{{ total_income }}</h2>
+    <h2>Total Expense: ₹{{ total_expense }}</h2>
+    <h2>Balance: ₹{{ balance }}</h2>
+    <h2>Category Wise Expenses</h2>
+    <table>
+        <tr>
+            <th>Category</th>
+            <th>Total Expense</th>
+        </tr>
+        {% for row in category_data %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>₹{{ row[1] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/home">Back Home</a>
+</body>
+
+</html>
