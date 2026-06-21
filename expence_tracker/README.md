@@ -10,16 +10,16 @@ A full-stack Expense Tracker web application built using Flask, SQLite, HTML, an
 * Delete Transactions
 * View Current Balance
 * Monthly Expense Filtering
-* Category-wise Expense Tracking
-* Financial Summary Dashboard
-* SQLite Database Integration
+* Category-wise Expense Tracking (X)
+* Financial Summary Dashboard (X)
+* SQLite3 Database Integration
 * Responsive User Interface with HTML and CSS
 
 
 ## Technologies Used
 * Python
 * Flask
-* SQLite
+* SQLite3
 * HTML5
 * CSS3
 * Jinja2 Templates
@@ -28,7 +28,7 @@ A full-stack Expense Tracker web application built using Flask, SQLite, HTML, an
 ## Project Structure
 * User authentication system
 * Transaction management module
-* Database management using SQLite
+* Database management using SQLite3
 * Summary and reporting features
 * Frontend templates and styling
 
